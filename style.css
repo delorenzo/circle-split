@@ -1,0 +1,34 @@
+@font-face {
+    font-family: 'ArcadeClassic';
+    src: url('ArcadeClassic.woff2') format('woff2'),
+        url('ArcadeClassic.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'ArcadeClassic', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: normal;
+}
+
+h1 {
+    padding: 20px;
+}
+
+body {
+    background: #78c1f3;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+canvas {
+    background: #ffffff;
+    box-shadow: 14px 14px 0 0 #000000;
+}
